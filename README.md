@@ -8,11 +8,11 @@
 	<h3>WEB</h3>
 	<img src="https://skillicons.dev/icons?i=html,css,js" />
 	<h3>LANG</h3>
-	<img src="https://skillicons.dev/icons?i=ts" />
+	<img src="https://skillicons.dev/icons?i=ts,rust" />
 	<h3>ENV</h3>
-	<img src="https://skillicons.dev/icons?i=vscode" />
+	<img src="https://skillicons.dev/icons?i=neovim" />
 	<h3>GIT</h3>
-	<img src="https://skillicons.dev/icons?i=git,github,gitlab" />
+	<img src="https://skillicons.dev/icons?i=git,github" />
 	<h3>FW</h3>
 	<img src="https://skillicons.dev/icons?i=react,tailwind" />
 	<h3>RUNTIME</h3>
